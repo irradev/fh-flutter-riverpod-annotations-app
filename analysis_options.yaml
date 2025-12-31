@@ -1,0 +1,17 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  plugins:
+    - riverpod_lint
+
+plugins:
+  riverpod_lint: <latest version from https://pub.dev/packages/riverpod_lint>
+
+linter:
+  rules:
+    - prefer_typing_uninitialized_variables
+    - prefer_const_constructors
+    - prefer_relative_imports
+    # - sort_constructors_first
+    - sort_unnamed_constructors_first
+    - sort_pub_dependencies
